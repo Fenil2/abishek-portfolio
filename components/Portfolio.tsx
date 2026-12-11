@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { MdPlayArrow, MdVisibility, MdClose } from 'react-icons/md';
+import { MdPlayArrow, MdClose } from 'react-icons/md';
 import { sectionTopShade } from '@/lib/styles';
 
 type Project = {
@@ -174,16 +174,8 @@ export default function Portfolio() {
         )}
       </button>
 
-      <div className="p-5">
-        <h3 className="text-lg font-bold mb-2" style={{ color: '#F5F5F5' }}>{project.title}</h3>
-        <p className="text-sm mb-4" style={{ color: 'rgba(245, 245, 245, 0.72)' }}>{project.description}</p>
-
-        {project.views && (
-          <div className="flex items-center gap-2 text-sm" style={{ color: 'rgba(245, 245, 245, 0.6)' }}>
-            <MdVisibility size={18} />
-            <span>{project.views} views</span>
-          </div>
-        )}
+      <div className="px-5 py-4">
+        <h3 className="text-center font-bold" style={{ color: '#F5F5F5' }}>{project.title}</h3>
       </div>
     </div>
   );
@@ -265,9 +257,8 @@ export default function Portfolio() {
                   border: '1px solid rgba(220, 38, 38, 0.2)'
                 }}
               >
-                <div className="p-5">
-                  <h3 className="text-lg font-bold mb-2" style={{ color: '#F5F5F5' }}>{project.title}</h3>
-                  <p className="text-sm" style={{ color: 'rgba(245, 245, 245, 0.72)' }}>{project.description}</p>
+                <div className="px-5 py-4">
+                  <h3 className="text-center font-bold" style={{ color: '#F5F5F5' }}>{project.title}</h3>
                 </div>
 
                 <button
