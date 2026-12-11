@@ -25,7 +25,6 @@ export default function About() {
         aria-hidden="true"
       ></div>
 
-      <div className="absolute top-0 right-0 w-96 h-96 rounded-full blur-3xl -mr-32 -mt-32" style={{ backgroundColor: 'rgba(220, 38, 38, 0.08)' }}></div>
 
       <div className="max-w-6xl mx-auto relative z-10">
         <div className="mb-16 text-center" data-reveal>
