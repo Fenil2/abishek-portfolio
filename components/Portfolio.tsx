@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { MdPlayArrow, MdVisibility, MdClose } from 'react-icons/md';
+import { sectionTopShade } from '@/lib/styles';
 
 type Project = {
   id: number;
@@ -188,7 +189,7 @@ export default function Portfolio() {
   );
 
   return (
-    <section id="portfolio" className="relative py-20 px-4 md:px-6 lg:px-8 md:py-32 overflow-x-clip" style={{ backgroundColor: '#000000' }}>
+    <section id="portfolio" className="relative py-20 px-4 md:px-6 lg:px-8 md:py-32 overflow-x-clip" style={{ background: `${sectionTopShade}, #000000` }}>
       <div className="max-w-7xl mx-auto">
         <div className="mb-16 text-center" data-reveal>
           <div className="inline-block mb-4 px-4 py-2 rounded-full" style={{ backgroundColor: 'rgba(220, 38, 38, 0.18)' }}>

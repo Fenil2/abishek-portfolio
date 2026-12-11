@@ -5,6 +5,7 @@ import type { ChangeEvent, FormEvent } from 'react';
 import Link from 'next/link';
 import { MdMail, MdPhone, MdLocationOn, MdPlayArrow } from 'react-icons/md';
 import { siteConfig } from '@/lib/site';
+import { sectionTopShade } from '@/lib/styles';
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -68,7 +69,7 @@ export default function Contact() {
     <section
       id="contact"
       className="relative overflow-hidden px-4 py-20 md:px-6 md:py-32 lg:px-8"
-      style={{ backgroundColor: '#000000' }}
+      style={{ background: `${sectionTopShade}, #000000` }}
     >
       <div className="mx-auto max-w-7xl">
         <div className="mb-16 text-center" data-reveal>

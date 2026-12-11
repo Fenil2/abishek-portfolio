@@ -1,6 +1,7 @@
 'use client';
 
 import { MdPlayArrow, MdPalette, MdStars, MdPeople } from 'react-icons/md';
+import { sectionTopShade } from '@/lib/styles';
 
 export default function Skills() {
   const skillCategories = [
@@ -36,7 +37,7 @@ export default function Skills() {
   ];
 
   return (
-    <section id="skills" className="relative py-20 px-4 md:px-6 lg:px-8 md:py-32 overflow-hidden" style={{ background: 'linear-gradient(to bottom, #000000, rgba(220, 38, 38, 0.08))' }}>
+    <section id="skills" className="relative py-20 px-4 md:px-6 lg:px-8 md:py-32 overflow-hidden" style={{ background: `${sectionTopShade}, linear-gradient(to bottom, #000000, rgba(220, 38, 38, 0.08))` }}>
       <div className="max-w-7xl mx-auto">
         <div className="mb-16 text-center" data-reveal>
           <div className="inline-block mb-4 px-4 py-2 rounded-full" style={{ backgroundColor: 'rgba(220, 38, 38, 0.18)' }}>
