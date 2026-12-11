@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { AiOutlineMenu, AiOutlineClose } from 'react-icons/ai';
 import { siteConfig } from '@/lib/site';
@@ -18,10 +17,11 @@ export default function Header() {
   }, []);
 
   const navLinks = [
-    { label: 'About', href: '/about' },
-    { label: 'Portfolio', href: '/portfolio' },
-    { label: 'Skills', href: '/skills' },
-    { label: 'Contact', href: '/contact' },
+    { label: 'Home', href: '/#home' },
+    { label: 'About', href: '/#about' },
+    { label: 'Projects', href: '/#portfolio' },
+    { label: 'Skills', href: '/#skills' },
+    { label: 'Contact', href: '/#contact' },
   ];
 
   return (
@@ -34,17 +34,9 @@ export default function Header() {
       }}
     >
       <nav
-        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between transition-all duration-500"
+        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-end md:justify-center transition-all duration-500"
         style={{ paddingTop: scrolled ? '0.6rem' : '1rem', paddingBottom: scrolled ? '0.6rem' : '1rem' }}
       >
-        <Link
-          href="/"
-          className="transition-transform duration-300 hover:scale-105"
-          aria-label="Abishek J home"
-        >
-          <Image src="/logo.png" alt="Abishek J logo" width={104} height={44} priority />
-        </Link>
-
         <div className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
             <Link

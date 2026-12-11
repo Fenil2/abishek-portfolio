@@ -17,21 +17,13 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-background text-foreground overflow-hidden">
+    <main className="min-h-screen bg-background text-foreground overflow-x-clip">
       <Header />
       <Hero />
-      <section id="about">
-        <About />
-      </section>
-      <section id="portfolio">
-        <Portfolio />
-      </section>
-      <section id="skills">
-        <Skills />
-      </section>
-      <section id="contact">
-        <Contact />
-      </section>
+      <About />
+      <Portfolio />
+      <Skills />
+      <Contact />
       <Footer />
     </main>
   );

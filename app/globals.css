@@ -249,6 +249,7 @@
 /* ---------- Smooth cinematic scrolling ---------- */
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 72px; /* keep section headings clear of the fixed header */
 }
 
 /* ---------- Scroll-reveal system ---------- *

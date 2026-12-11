@@ -1,6 +1,6 @@
 'use client';
 
-import { MdVideoLibrary, MdCameraAlt, MdAutoAwesome } from 'react-icons/md';
+import { MdVideoLibrary, MdCameraAlt } from 'react-icons/md';
 
 export default function About() {
   const highlights = [
@@ -13,11 +13,6 @@ export default function About() {
       icon: MdCameraAlt,
       title: 'Videography',
       description: 'Professional camera operation and on-location shoot expertise'
-    },
-    {
-      icon: MdAutoAwesome,
-      title: 'Motion Graphics',
-      description: 'Creating dynamic motion graphics and visual effects'
     }
   ];
 
@@ -38,8 +33,8 @@ export default function About() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-12 mb-20">
-          <div data-reveal="left">
+        <div className="flex flex-col gap-10 md:gap-12 mb-20">
+          <div data-reveal>
             <p className="text-lg leading-relaxed mb-6" style={{ color: '#F5F5F5' }}>
               I&apos;m Abishek.J, a passionate video editor and videographer based in Chennai. My journey in video production started with a genuine love for visual storytelling and has evolved into a professional expertise spanning multiple industries.
             </p>
@@ -51,14 +46,14 @@ export default function About() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4 md:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6">
             {highlights.map((highlight, index) => {
               const Icon = highlight.icon;
               return (
                 <div
                   key={index}
                   className="cine-card p-6 rounded-lg cursor-pointer"
-                  data-reveal="right"
+                  data-reveal
                   style={{
                     backgroundColor: 'rgba(17, 17, 17, 0.92)',
                     border: '1px solid rgba(220, 38, 38, 0.2)',
@@ -90,9 +85,9 @@ export default function About() {
           <h3 className="text-2xl font-bold mb-4 mt-12" style={{ color: '#F5F5F5' }} data-reveal>Recent Experience</h3>
 
           {[
-            { title: 'Video Editor - GrowMedico', date: 'Jul 2025 - Present', desc: 'Editing short-form videos for aesthetic clinics and medical brands spanning PRP, GFC, Ayurveda, and plastic surgery.' },
-            { title: 'Freelance Video Editor - CrownX', date: 'Ongoing', desc: 'Creating motion graphics explainer videos, long-form content, trailers, and short-form reels for YouTube and social media.' },
-            { title: 'Freelance Videographer & Video Editor', date: 'Jan 2024 - Jun 2025', desc: 'Worked with diverse clients including automobile brands, luxury resorts, aesthetic clinics, and hospitality businesses.' }
+            { title: 'Video Editor - GrowMedico', date: 'Jul 2025 - Present', desc: 'Edit around 3 short-form videos a day for 30+ aesthetic and medical brands (PRP, GFC, Ayurveda, plastic surgery). 1,000+ videos delivered.' },
+            { title: 'Freelance Video Editor - CrownX', date: 'Ongoing', desc: 'Motion graphics explainers, long-form content, trailers and short-form reels for YouTube and social media.' },
+            { title: 'Freelance Videographer & Video Editor', date: 'Jan 2024 - Jun 2025', desc: '200+ videos and shoots for automotive, hospitality, dental, wellness, beauty and food brands. Also edited 50 videos in the Mamba Visuals 100-video Instagram challenge (account peaked at 50K followers) and assisted on candid wedding photo and video shoots.' }
           ].map((exp, idx) => (
             <div key={idx} className="cine-card mb-6 p-6 rounded-lg" data-reveal="left" style={{ backgroundColor: 'rgba(17, 17, 17, 0.92)', border: '1px solid rgba(220, 38, 38, 0.2)', '--reveal-delay': `${idx * 0.1}s` } as React.CSSProperties}>
               <h4 className="text-lg font-bold" style={{ color: '#DC2626' }}>{exp.title}</h4>

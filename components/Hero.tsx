@@ -12,11 +12,11 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center pt-24 md:pt-20 pb-10 px-4 md:px-6 lg:px-8 overflow-hidden">
+    <section id="home" className="relative min-h-screen flex items-center justify-center pt-24 md:pt-20 pb-10 px-4 md:px-6 lg:px-8 overflow-hidden">
       {/* Slow cinematic push-in on the backdrop */}
       <div className="absolute inset-0 overflow-hidden">
         <div
-          className="absolute inset-0 bg-center bg-cover bg-no-repeat opacity-20 animate-ken-burns"
+          className="absolute inset-0 bg-center bg-cover bg-no-repeat opacity-45 animate-ken-burns"
           style={{ backgroundImage: "url('/s.jpg')" }}
         ></div>
       </div>
@@ -59,11 +59,11 @@ export default function Hero() {
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
-          <Link href="/portfolio" className="group px-8 py-4 rounded-lg font-bold transition-all duration-300 transform hover:scale-105 flex items-center justify-center gap-2 animate-glow-pulse" style={{ backgroundColor: '#DC2626', color: '#FFFFFF' }}>
+          <Link href="/#portfolio" className="group px-8 py-4 rounded-lg font-bold transition-all duration-300 transform hover:scale-105 flex items-center justify-center gap-2 animate-glow-pulse" style={{ backgroundColor: '#DC2626', color: '#FFFFFF' }}>
             <MdPlayArrow size={20} className="group-hover:translate-x-1 transition-transform" />
             Watch My Work
           </Link>
-          <Link href="/contact" className="px-8 py-4 rounded-lg font-bold transition-all duration-300 transform hover:scale-105" style={{ backgroundColor: 'rgba(255, 255, 255, 0.05)', border: '2px solid #DC2626', color: '#F5F5F5' }}>
+          <Link href="/#contact" className="px-8 py-4 rounded-lg font-bold transition-all duration-300 transform hover:scale-105" style={{ backgroundColor: 'rgba(255, 255, 255, 0.05)', border: '2px solid #DC2626', color: '#F5F5F5' }}>
             Get In Touch
           </Link>
         </div>
@@ -78,8 +78,8 @@ export default function Hero() {
             <div className="text-sm mt-2" style={{ color: 'rgba(245, 245, 245, 0.7)' }}>Years Experience</div>
           </div>
           <div className="cine-card p-4 rounded-lg cursor-default" style={{ backgroundColor: 'rgba(17, 17, 17, 0.92)', border: '1px solid rgba(220, 38, 38, 0.2)' }}>
-            <div className="text-3xl md:text-4xl font-bold" style={{ color: '#DC2626' }}>100%</div>
-            <div className="text-sm mt-2" style={{ color: 'rgba(245, 245, 245, 0.7)' }}>Client Satisfied</div>
+            <div className="text-3xl md:text-4xl font-bold" style={{ color: '#DC2626' }}>2000+</div>
+            <div className="text-sm mt-2" style={{ color: 'rgba(245, 245, 245, 0.7)' }}>Videos Edited</div>
           </div>
         </div>
       </div>
@@ -90,10 +90,10 @@ export default function Hero() {
         aria-label="Scroll to explore"
         className="absolute bottom-6 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-1"
       >
-        <span className="text-xs font-bold tracking-widest uppercase" style={{ color: 'rgba(245, 245, 245, 0.5)' }}>
+        {/* <span className="text-xs font-bold tracking-widest uppercase" style={{ color: 'rgba(245, 245, 245, 0.5)' }}>
           Scroll
         </span>
-        <MdKeyboardArrowDown size={26} className="animate-scroll-cue" style={{ color: '#DC2626' }} />
+        <MdKeyboardArrowDown size={26} className="animate-scroll-cue" style={{ color: '#DC2626' }} /> */}
       </Link>
     </section>
   );

@@ -26,12 +26,7 @@ export default function Skills() {
     }
   ];
 
-  const languages = [
-    { name: 'English', level: 95 },
-    { name: 'Tamil', level: 90 },
-    { name: 'Hindi', level: 70 },
-    { name: 'Kannada', level: 60 }
-  ];
+  const languages = ['English', 'Tamil', 'Hindi'];
 
   const stats = [
     { value: '50+', label: 'Projects Delivered' },
@@ -88,29 +83,19 @@ export default function Skills() {
 
         <div className="mb-16">
           <h3 className="text-2xl font-bold mb-8" style={{ color: '#F5F5F5' }} data-reveal>Languages</h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-6">
             {languages.map((lang, index) => (
               <div
-                key={index}
+                key={lang}
                 className="cine-card p-6 rounded-lg"
                 data-reveal
                 style={{
                   backgroundColor: 'rgba(17, 17, 17, 0.92)',
                   border: '1px solid rgba(220, 38, 38, 0.2)',
                   '--reveal-delay': `${index * 0.1}s`,
-                  '--level': `${lang.level}%`,
                 } as React.CSSProperties}
               >
-                <div className="flex justify-between items-center mb-3">
-                  <h4 className="font-bold" style={{ color: '#DC2626' }}>{lang.name}</h4>
-                  <span className="text-sm" style={{ color: 'rgba(245, 245, 245, 0.7)' }}>{lang.level}%</span>
-                </div>
-                <div className="h-2 rounded-full" style={{ backgroundColor: 'rgba(255, 255, 255, 0.12)' }}>
-                  <div
-                    className="skill-bar h-full rounded-full"
-                    style={{ width: `${lang.level}%`, backgroundColor: '#DC2626' }}
-                  ></div>
-                </div>
+                <h4 className="font-bold" style={{ color: '#DC2626' }}>{lang}</h4>
               </div>
             ))}
           </div>
