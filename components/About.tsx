@@ -18,6 +18,13 @@ export default function About() {
 
   return (
     <section id="about" className="relative py-20 px-4 md:px-6 lg:px-8 md:py-32 overflow-hidden" style={{ background: 'linear-gradient(to bottom, #000000, rgba(220, 38, 38, 0.08))' }}>
+      {/* Shade at the top that continues the hero's red tone, so the section doesn't start on a hard black edge */}
+      <div
+        className="absolute top-0 left-0 right-0 h-72 pointer-events-none"
+        style={{ background: 'linear-gradient(to bottom, #1a0303 0%, rgba(26, 3, 3, 0.6) 40%, transparent 100%)' }}
+        aria-hidden="true"
+      ></div>
+
       <div className="absolute top-0 right-0 w-96 h-96 rounded-full blur-3xl -mr-32 -mt-32" style={{ backgroundColor: 'rgba(220, 38, 38, 0.08)' }}></div>
 
       <div className="max-w-6xl mx-auto relative z-10">

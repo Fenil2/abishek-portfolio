@@ -35,6 +35,13 @@ export default function Hero() {
         }}
       ></div>
 
+      {/* Soft fade at the bottom so the hero blends into the About section */}
+      <div
+        className="absolute bottom-0 left-0 right-0 h-40 pointer-events-none"
+        style={{ background: 'linear-gradient(to bottom, transparent, #1a0303)' }}
+        aria-hidden="true"
+      ></div>
+
       {/* Letterbox bars that retract on load */}
       <div
         className="absolute top-0 left-0 right-0 h-[8vh] bg-black z-20 pointer-events-none cine-bar"
