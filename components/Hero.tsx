@@ -13,12 +13,17 @@ export default function Hero() {
 
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center pt-24 md:pt-20 pb-10 px-4 md:px-6 lg:px-8 overflow-hidden">
-      {/* Slow cinematic push-in on the backdrop */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div
-          className="absolute inset-0 bg-center bg-cover bg-no-repeat opacity-45 animate-ken-burns"
-          style={{ backgroundImage: "url('/s.jpg')" }}
-        ></div>
+      {/* Background video, dimmed so the headline stays readable */}
+      <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
+        <video
+          src="https://res.cloudinary.com/dfyoup4e5/video/upload/v1796989811/bg_ttaan3.mp4"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          className="absolute inset-0 w-full h-full object-cover opacity-45"
+        />
       </div>
 
       {/* Cinematic vignette */}
